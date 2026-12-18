@@ -2,7 +2,7 @@
 
 Dashboard monitoring media sosial untuk **TJEMPAKA**, brand parfum lokal yang memadukan budaya Indonesia dengan gaya Gen Z (nilai: emansipasi perempuan, kebebasan berekspresi, kepercayaan diri). Dibuat sebagai Tugas Akhir mata kuliah *Product Development for Media Intelligence & OTT Media*, Prodi Produksi Media, Vokasi Universitas Indonesia.
 
-**Demo live:** `https://<username>.github.io/<nama-repo>/` *(ganti setelah GitHub Pages aktif)*
+**Demo live:** `(https://sekarasha.github.io/tjempaka-dashboard/)` 
 
 ## Untuk siapa dan keputusan apa
 - **Pengguna:** tim media sosial TJEMPAKA.
