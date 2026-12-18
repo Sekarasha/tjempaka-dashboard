@@ -1,0 +1,24 @@
+# Rahasia / variabel lingkungan
+.env
+.env.*
+!.env.example
+
+# Pustaka & cache
+node_modules/
+__pycache__/
+*.pyc
+.venv/
+
+# Log
+*.log
+
+# Data mentah (berisi metadata kreator: avatar, bio) — jangan diunggah
+02_Data/raw/
+*.csv
+
+# Dokumen kerja & arsip versi lama
+03_Dokumen/
+01_Dashboard/arsip/
+~$*
+.DS_Store
+Thumbs.db
